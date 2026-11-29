@@ -13,7 +13,7 @@ The trained model generates binary predictions:
 
 ## Live Application
 
-https://fraud-detection-plum-three.vercel.app
+https://fraud-detection-nory32ktm-acme-4a68.vercel.app
 
 
 ## Key Features
